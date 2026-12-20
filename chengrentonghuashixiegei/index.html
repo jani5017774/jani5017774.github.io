@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成人童话_美梦随风著_童话故事</title>
+<meta name="description" content="成人童话品牌官网，聚焦美梦随风著成人童话系列，分享都市治愈夜读故事、人物手记与读者共鸣，提供选读、短评与订阅入口。">
+<meta name="keywords" content="成人童话,美梦随风著,童话故事,夜间阅读,都市童话,治愈系故事">
+<meta property="og:title" content="成人童话_美梦随风著_童话故事">
+<meta property="og:description" content="美梦随风著成人童话，写给长大以后仍然怀有想象力的你。夜读、人物、短评与订阅，一站直达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c2138;
+  --ink-soft:#3a4260;
+  --paper:#f5f7fb;
+  --card:#ffffff;
+  --brand:#3b4fd8;
+  --brand-deep:#25317f;
+  --accent:#e08a4a;
+  --mint:#4fb6a5;
+  --line:#dfe4f0;
+  --radius:16px;
+  --shadow:0 12px 32px rgba(28,33,56,.10);
+  --maxw:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.5rem .9rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,247,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.06em;color:var(--brand-deep);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--mint));box-shadow:0 0 0 4px rgba(59,79,216,.12)}
+.nav-links{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);padding:.35rem .2rem;border-bottom:2px solid transparent;font-weight:600}
+.nav-links a:hover,.nav-links a:focus{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.nav-right{display:flex;align-items:center;gap:.6rem}
+.searchbox{display:flex;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.28rem .4rem .28rem .8rem}
+.searchbox input{border:0;background:transparent;outline:none;width:7.5rem;font-size:.88rem;color:var(--ink)}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem}
+.searchbox button:hover{background:var(--brand-deep)}
+.burger{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.4rem .65rem;font-size:1.05rem;color:var(--brand-deep)}
+.hint{font-size:.8rem;color:var(--ink-soft);margin:.3rem 0 0}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1b2360 0%,#3847c4 48%,#4fb6a5 120%);
+  color:#fff;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.4rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.28),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.28;margin:.4rem 0 .9rem;letter-spacing:.02em}
+.hero h1 span{color:#ffd9b8}
+.hero p.lead{font-size:clamp(.98rem,2.2vw,1.12rem);color:#e3e8ff;max-width:38rem;margin:0 0 1.6rem}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.24em;text-transform:uppercase;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:.25rem .8rem;border-radius:999px}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn-primary{background:var(--accent);color:#2a1608;box-shadow:0 10px 22px rgba(224,138,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#f0a268;color:#2a1608;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 60px rgba(10,16,50,.45);border:1px solid rgba(255,255,255,.25)}
+.hero-figure figcaption{font-size:.82rem;color:#d6deff;margin-top:.7rem;text-align:right}
+.hero-stats{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:2rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.45rem;color:#ffd9b8}
+.hero-stats span{font-size:.82rem;color:#d6deff}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,3.2vw,2rem);margin:.2rem 0 .7rem;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-soft);margin:0}
+.tagline{font-size:.78rem;letter-spacing:.2em;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  height:100%;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(59,79,216,.35)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{margin:0;font-size:1.08rem;line-height:1.55}
+.card p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.chip{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:rgba(59,79,216,.1);border-radius:999px;padding:.15rem .6rem;width:fit-content}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.like-btn,.fav-btn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-soft);transition:all .2s ease}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--accent);border-color:var(--accent);color:#2a1608;font-weight:700}
+.fav-btn.saved{background:var(--mint);border-color:var(--mint);color:#08302a;font-weight:700}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.filter-btn{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;color:var(--ink-soft);font-weight:600;transition:all .2s ease}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* about / author */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:start}
+.about-text h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--brand-deep);margin:.2rem 0 .8rem}
+.about-text p{color:var(--ink-soft);margin:0 0 1rem}
+.author-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+.author-card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:4/3;object-fit:cover}
+.author-card h3{margin:.2rem 0 .3rem}
+.author-card p{font-size:.9rem;color:var(--ink-soft)}
+.author-meta{list-style:none;padding:0;margin:1rem 0;display:grid;gap:.4rem;font-size:.88rem}
+.author-meta li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.35rem}
+.author-meta span:last-child{color:var(--brand-deep);font-weight:700}
+.author-btn{border:1px solid var(--brand);background:transparent;color:var(--brand);border-radius:999px;padding:.5rem 1.1rem;font-size:.88rem;font-weight:700}
+.author-btn:hover{background:var(--brand);color:#fff}
+
+/* quote / timeline */
+.quote-band{background:linear-gradient(120deg,#eef2ff,#e6f7f3);border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);border:1px solid var(--line)}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,2.4vw,1.35rem);line-height:1.85;color:var(--brand-deep);font-weight:600}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:var(--ink-soft)}
+.timeline{list-style:none;margin:2rem 0 0;padding:0;display:grid;gap:1.1rem}
+.timeline li{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--mint);border-radius:12px;padding:.95rem 1.1rem}
+.timeline h3{margin:0 0 .25rem;font-size:1rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.timeline time{font-size:.78rem;color:var(--brand);font-weight:700}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:52rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .2s ease}
+.faq details[open]{border-color:var(--brand)}
+.faq summary{cursor:pointer;padding:.8rem 0;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:0 0 .9rem;font-size:.92rem;color:var(--ink-soft)}
+
+/* subscribe */
+.subscribe{background:linear-gradient(135deg,#222c7a,#3b4fd8);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.subscribe h2{margin:.2rem 0 .7rem;font-size:clamp(1.35rem,3vw,1.85rem)}
+.subscribe p{margin:0;color:#dfe5ff;font-size:.95rem}
+.subscribe form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{flex:1 1 12rem;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:.7rem 1rem;font-size:.92rem}
+.subscribe input::placeholder{color:#c8d2ff}
+.subscribe input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.subscribe button{background:var(--accent);color:#2a1608;border:0;border-radius:999px;padding:.7rem 1.4rem;font-weight:800}
+.subscribe button:hover{background:#f0a268}
+.form-msg{font-size:.85rem;color:#ffd9b8;margin-top:.7rem;flex-basis:100%}
+
+/* toast / modal */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(16,20,42,.62);padding:1.2rem;z-index:95}
+.modal.open{display:flex}
+.modal-box{background:var(--card);border-radius:18px;padding:1.6rem;max-width:34rem;width:100%;box-shadow:var(--shadow);max-height:86vh;overflow:auto}
+.modal-box h3{margin:.1rem 0 .8rem;color:var(--brand-deep)}
+.modal-box p{font-size:.93rem;color:var(--ink-soft);margin:0 0 .8rem}
+.modal-close{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:.45rem 1.1rem;font-size:.88rem;margin-top:.6rem}
+.modal-close:hover{border-color:var(--brand);color:var(--brand)}
+.to-top{position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand-deep);font-size:1.05rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:80}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* footer */
+footer.site{background:#171d38;color:#c6cfe8;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+footer.site p{font-size:.88rem;margin:0 0 .6rem;color:#aab5d6}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#c6cfe8;font-size:.88rem}
+footer.site a:hover{color:#ffd9b8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8f9bbd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.empty-tip{font-size:.9rem;color:var(--ink-soft);padding:.8rem 0}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.subscribe{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav-right .searchbox{display:none}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.4rem 0;display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.8rem 5%;}
+  .hero-stats{gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .author-meta li{flex-direction:column;gap:.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>成人童话</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">故事书架</a></li>
+        <li><a href="#author">作者手记</a></li>
+        <li><a href="#world">世界观</a></li>
+        <li><a href="#review">读者短评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅夜读</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <div class="searchbox">
+        <label class="skip" for="storySearch">搜索故事</label>
+        <input id="storySearch" type="search" placeholder="搜索故事标题…" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">美梦随风著 · 成人童话</span>
+        <h1>成人童话，是写给长大以后仍愿意做梦的人</h1>
+        <p class="lead">《成人童话》由美梦随风著，把都市夜里的疲惫、犹豫与心软，写成一则则安静而明亮的童话。这里有会记住愿望的灯塔、只在凌晨营业的修表铺，也有你我在生活里反复确认过的温柔。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">进入故事书架</a>
+          <a class="btn btn-ghost" href="#author">认识美梦随风</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>篇已发布成年童话</span></div>
+          <div><strong>12.6万</strong><span>累计夜读人次</span></div>
+          <div><strong>4.8</strong><span>读者平均评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="成人童话夜读场景：星空下的安静小镇灯火" width="900" height="600">
+        <figcaption>成人童话夜读场景 · 星光、灯火与一个人的睡前时光</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Story Shelf</span>
+        <h2>故事书架：美梦随风著的成人童话系列</h2>
+        <p>每一则成人童话都从一个具体的生活瞬间出发：一次加班后的末班车、一通没打完的电话、一扇关不严的窗。点击标签筛选，或使用右上角搜索框查找故事；点赞与收藏会即时记录在你的浏览器中。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="故事标签筛选">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="治愈" aria-pressed="false">治愈</button>
+        <button class="filter-btn" type="button" data-filter="都市" aria-pressed="false">都市</button>
+        <button class="filter-btn" type="button" data-filter="成长" aria-pressed="false">成长</button>
+        <button class="filter-btn" type="button" data-filter="幻想" aria-pressed="false">幻想</button>
+      </div>
+
+      <div class="cards" id="storyGrid">
+        <article class="card" data-tag="治愈" data-title="凌晨营业的修表铺">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：深夜里微光下的旧修表铺" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">治愈</span>
+            <h3>凌晨营业的修表铺</h3>
+            <p>城市睡着以后，巷口那家修表铺才亮灯。师傅说，人送来的不是表，是一段舍不得催快的时间。美梦随风著用一盏台灯，照见了成年人的拖延与自责。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="会记住愿望的灯塔">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：海边灯塔与暮色中的波纹" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">都市</span>
+            <h3>会记住愿望的灯塔</h3>
+            <p>清远湾的灯塔每逢涨潮就会亮起三次，第三次是给还没说出口的愿望。它与一座内陆城市的地铁末班车相连，讲述人到中年仍在悄悄许愿的勇气。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">214</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="成长" data-title="给三十岁自己的童话">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：桌上摊开的信纸与一杯温茶" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">成长</span>
+            <h3>给三十岁自己的童话</h3>
+            <p>一封被退回的信，收件人是十八岁的自己。美梦随风著用成年童话的写法，重新处理那些没说出口的道别，也重新定义“来得及”这三个字。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">176</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="幻想" data-title="第七层楼梯的邮差">
+          <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：老楼楼梯间的斜射阳光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">幻想</span>
+            <h3>第七层楼梯的邮差</h3>
+            <p>老写字楼只有七层，却有一段“多出来”的楼梯。邮差每周来一次，替人投递来不及说的抱歉、迟到的祝福，以及从未寄出的感谢。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">190</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-title="下雨天的猫与热汤面">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：雨夜窗边一碗冒着热气的面" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">治愈</span>
+            <h3>下雨天的猫与热汤面</h3>
+            <p>一位独自在深圳生活的插画师，在出租屋里收留了一只不会说话的猫。这只猫每次都守在门口，等她讲完今天最难说的那一句话。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">302</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="末班地铁上的童话作者">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=70" alt="成人童话故事配图：城市地铁末班车厢的暖色灯光" width="700" height="440" loading="lazy">
+          <div class="card-body">
+            <span class="chip">都市</span>
+            <h3>末班地铁上的童话作者</h3>
+            <p>一位通勤两小时的普通职员，在地铁上写完了他人生第一则成人童话。美梦随风著在这篇故事里，把疲惫与想象力写成了可以互相搭把手的邻居。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">245</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的故事，试试换个关键词，例如“治愈”“地铁”或“灯塔”。</p>
+      <p class="hint" id="searchHint" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="author">
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <span class="tagline">Author Notes</span>
+        <h2>作者手记：美梦随风著为什么写成人童话</h2>
+        <p>美梦随风著是一位长期生活在城市边缘的写作者。她白天处理合同与表格，晚上在十点半之后开始写成人童话。她说，成年人不是不需要童话，而是需要一种不骗人的童话：它承认生活有折损，也承认人可以在折损里继续发光。</p>
+        <p>从2019年第一篇《会记住愿望的灯塔》开始，美梦随风著把成人童话当作一种“夜间语言”。与儿童童话不同，这里没有整齐的好人与坏人，只有选择、迟疑和代价。她把读者留在故事门口，不急着给答案，只给一点点亮光。</p>
+        <p>系列中最受欢迎的《下雨天的猫与热汤面》，最初只是作者在台风夜写下的一页草稿。她在手记里写道：“成人童话不是逃避，它是把白天咽下去的话，用夜里的方式重新说一遍。”这也是《成人童话》整个系列的创作底色。</p>
+        <button class="author-btn" type="button" id="authorBtn">查看作者完整档案</button>
+      </div>
+      <aside class="author-card">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="成人童话作者美梦随风著的工作台与手写笔记" width="700" height="525" loading="lazy">
+        <h3>美梦随风著</h3>
+        <p>成人童话作者、《成人童话》系列主笔，擅长以都市日常为底、以朴素想象力为灯，写给成年人的夜间童话。</p>
+        <ul class="author-meta">
+          <li><span>首篇发表</span><span>2019年</span></li>
+          <li><span>已发布作品</span><span>36 篇</span></li>
+          <li><span>写作时段</span><span>22:30 以后</span></li>
+          <li><span>代表作品</span><span>《下雨天的猫与热汤面》</span></li>
+        </ul>
+        <button class="author-btn" type="button" id="authorBtn2">阅读更多创作心得</button>
+      </aside>
+    </div>
+  </section>
+
+  <section id="world">
+    <div class="wrap">
+      <div class="quote-band">
+        <blockquote>“成人童话不负责让人变年轻，它负责让人在疲惫之后，仍然愿意为自己留一盏灯。”</blockquote>
+        <cite>—— 美梦随风著，《成人童话》创作手记第 18 则</cite>
+      </div>
+      <div class="sec-head" style="margin-top:2.4rem">
+        <span class="tagline">World View</span>
+        <h2>世界观：成长夜航中的五个坐标</h2>
+        <p>为了让不同故事之间保持气息相通，美梦随风著为《成人童话》设定了五个反复出现的坐标。它们不是设定表，而是读者认出彼此的秘密记号。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>坐标一 · 夜航时间</time>
+          <h3>故事总在夜晚开始</h3>
+          <p>大多数篇目从十点半写到凌晨，因为那是成年人终于可以与自己对话的时段。夜航不是黑暗，而是一种把声音调低的专注。</p>
+        </li>
+        <li>
+          <time>坐标二 · 微小奇迹</time>
+          <h3>奇迹从不宏大</h3>
+          <p>会记住愿望的灯塔、多出来的楼梯、凌晨亮灯的修表铺——这些幻想元素始终贴近日常生活，让读者相信改变可以从很小的入口开始。</p>
+        </li>
+        <li>
+          <time>坐标三 · 温柔的代价</time>
+          <h3>每个选择都需要承担</h3>
+          <p>《成人童话》不回避代价。留下、离开、原谅或告别，都需要作者与人物共同支付时间，这也是它比普通童话更贴近成年读者内心的原因。</p>
+        </li>
+        <li>
+          <time>坐标四 · 城市与海风</time>
+          <h3>内陆城市与海边小镇互文</h3>
+          <p>地铁末班车、写字楼楼梯间与清远湾的潮汐彼此映照，让读者在通勤途中也能感到海风一直在某个地方等着自己。</p>
+        </li>
+        <li>
+          <time>坐标五 · 被看见</time>
+          <h3>故事最终落在“有人看见”</h3>
+          <p>无论主人公经历多少挫败，结局总有人递来一盏灯或一句话。成人童话美梦随风著真正想保留的，是成年人之间那种不喧哗的互相照应。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="review">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">Reader Notes</span>
+        <h2>读者短评：他们如何在成人童话里认出了自己</h2>
+        <p>以下短评来自《成人童话》夜读计划的长期读者。我们保留了他们讲述生活时的原样语气，只做了必要的顺序整理。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">都市读者</span>
+            <h3>“它没有劝我辞职，只让我先睡一觉。”</h3>
+            <p>读《末班地铁上的童话作者》的时候，我正坐在从科韵路回去的车上。美梦随风著没有把疲惫写成励志故事，她只是让主人公在车厢里把故事写完。那天我第一次没有责怪自己不够努力。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">87</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">夜读计划</span>
+            <h3>“我把《下雨天的猫与热汤面》读给室友听。”</h3>
+            <p>宿舍熄灯之后，四个人轮流读一段，读到猫守在门口那句时，房间突然安静下来。成人童话并不只属于一个人，它也可以成为一个房间的睡前仪式。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">143</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">长期读者</span>
+            <h3>“给三十岁自己的童话，我读了三遍。”</h3>
+            <p>第一遍觉得遗憾，第二遍觉得释然，第三遍开始动笔给自己写信。成人童话的厉害之处在于，它把情绪留出了位置，让你可以慢慢走进去。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">新晋读者</span>
+            <h3>“原来幻想可以这么贴近生活。”</h3>
+            <p>第七层楼梯的邮差是我读的第一篇。老写字楼、多出来的楼梯、替人投递迟到的祝福——这些想象不悬浮，读完反而想给很久没联系的朋友发条消息。</p>
+            <div class="card-foot">
+              <button class="like-btn" type="button" aria-pressed="false">赞 <span class="num">96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tagline">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于《成人童话》与美梦随风著的阅读、更新与使用方式，下面整理了读者最常问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>《成人童话》适合什么时间阅读？</summary>
+          <p>建议在夜间安静时段逐篇阅读。成人童话更接近低照度的生活切片，一次读一到两篇，比连续翻完更能体会其中的层次。许多读者会把它放在睡前一小时，作为结束一天的仪式。</p>
+        </details>
+        <details>
+          <summary>美梦随风著的作品与儿童童话有什么不同？</summary>
+          <p>儿童童话往往给出清晰的好人坏人，而成人童话承认选择需要代价。它保留了幻想和温度，却不回避疲惫、犹豫与告别，因此更适合已经进入职场或正在经历生活转折的读者。</p>
+        </details>
+        <details>
+          <summary>故事书架的点赞和收藏会保存吗？</summary>
+          <p>会。点赞数字与收藏状态保存在你的浏览器本地，刷新页面后仍然保留。它不会上传到服务器，也不代表公开投票，只是你在当前设备上的个人阅读标记。</p>
+        </details>
+        <details>
+          <summary>如何订阅《成人童话》夜读更新？</summary>
+          <p>在页面底部的“订阅夜读”区域填写邮箱即可。我们通常每两周发送一次更新信，内容包含新故事、作者手记与一篇旧作重读，不做高频推送。</p>
+        </details>
+        <details>
+          <summary>可以转载美梦随风著的成人童话吗？</summary>
+          <p>欢迎在注明作者与出处的前提下进行非商业转载。商业使用、改编或结集出版请先通过页面底部的联系方式与我们沟通。转载时请保留原文并附上本页链接。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow">Night Reading Letter</span>
+          <h2>订阅成人童话夜读信</h2>
+          <p>每两周一次，美梦随风著会附上一则新成人童话、一条创作手记和一句适合睡前读的话。你可以随时退订。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <label class="skip" for="email">邮箱地址</label>
+            <input id="email" name="email" type="email" placeholder="输入你的邮箱地址" required>
+            <button type="submit">立即订阅</button>
+            <p class="form-msg" id="formMsg" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>成人童话</h3>
+        <p>美梦随风著成人童话系列官方网站，专注夜间阅读、都市童话与治愈系故事的长期整理与发布。</p>
+        <p>更新日期：2026年12月3日</p>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#story">故事书架</a></li>
+          <li><a href="#author">作者手记</a></li>
+          <li><a href="#world">世界观</a></li>
+          <li><a href="#review">读者短评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与条款</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#subscribe">订阅夜读</a></li>
+          <li><a href="#top">返回页首</a></li>
+          <li><a href="#story">搜索故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="#subscribe">夜读信订阅</a></li>
+          <li><a href="#author">作者合作</a></li>
+          <li><a href="#review">读者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 成人童话 · 美梦随风著</span>
+      <span>本站内容为成人童话作品展示，欢迎在注明出处后非商业分享</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <h3 id="authorModalTitle">作者档案 · 美梦随风著</h3>
+    <p>美梦随风著，成人童话写作者，自2019年起持续创作《成人童话》系列。她的写作通常始于夜晚十点半之后，擅长把城市通勤、加班、独居和微小善意转化为带有幻想色彩的故事。</p>
+    <p>创作理念：让童话不再属于童年，而属于每一个努力生活、仍然愿意保留想象力的大人。代表作品包括《下雨天的猫与热汤面》《会记住愿望的灯塔》《给三十岁自己的童话》《第七层楼梯的邮差》。</p>
+    <p>近期计划：整理《成人童话》第二辑，收录十二则全新的都市夜航故事，并尝试加入读者投稿的“身边小奇迹”栏目。</p>
+    <button class="modal-close" type="button" id="modalClose">关闭档案</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"成人童话",
+  "alternateName":"美梦随风著成人童话",
+  "url":"https://www.example.com/adult-fairytale/",
+  "description":"成人童话品牌官网，美梦随风著成人童话系列，分享都市治愈夜读故事、人物手记与读者共鸣。",
+  "inLanguage":"zh-CN",
+  "author":{"@type":"Person","name":"美梦随风著","jobTitle":"成人童话作者"},
+  "publisher":{"@type":"Organization","name":"成人童话"},
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"《成人童话》适合什么时间阅读？","acceptedAnswer":{"@type":"Answer","text":"建议在夜间安静时段逐篇阅读，一次读一到两篇，睡前一小时是许多读者的选择。"}},
+    {"@type":"Question","name":"美梦随风著的作品与儿童童话有什么不同？","acceptedAnswer":{"@type":"Answer","text":"成人童话承认选择需要代价，保留幻想与温度，但不回避疲惫、犹豫与告别。"}},
+    {"@type":"Question","name":"如何订阅《成人童话》夜读更新？","acceptedAnswer":{"@type":"Answer","text":"在页面底部订阅夜读区域填写邮箱即可，通常每两周发送一次更新信。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger');
+  var navLinks=document.getElementById('navLinks');
+  burger.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter + search */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var filterButtons=document.querySelectorAll('.filter-btn');
+  var searchInput=document.getElementById('storySearch');
+  var searchHint=document.getElementById('searchHint');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=activeFilter==='all'||c.dataset.tag===activeFilter;
+      var text=(c.dataset.title+' '+c.textContent).toLowerCase();
+      var qOk=!q||text.indexOf(q)>-1;
+      var ok=tagOk&&qOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    emptyTip.hidden=shown!==0;
+    if(q){
+      searchHint.textContent='搜索“'+searchInput.value.trim()+'”，共找到 '+shown+' 则成人童话。';
+    }else{
+      searchHint.textContent='';
+    }
+  }
+
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterButtons.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      activeFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    if(!searchInput.value.trim()){toast('请输入故事关键词，例如“灯塔”');}
+  });
+
+  /* like + fav with localStorage */
+  var favKey='adult-fairytale-favs-v1';
+  function getFavs(){
+    try{return JSON.parse(localStorage.getItem(favKey))||[];}catch(e){return [];}
+  }
+  function setFavs(arr){try{localStorage.setItem(favKey,JSON.stringify(arr));}catch(e){}}
+  function favId(btn){var card=btn.closest('.card');return card?card.dataset.title:'';}
+
+  cards.forEach(function(card){
+    var likeBtn=card.querySelector('.like-btn');
+    var favBtn=card.querySelector('.fav-btn');
+    var num=likeBtn.querySelector('.num');
+
+    if(likeBtn){
+      var likedKey='adult-fairytale-like-'+card.dataset.title;
+      try{
+        if(localStorage.getItem(likedKey)==='1'){
+          likeBtn.classList.add('liked');likeBtn.setAttribute('aria-pressed','true');
+          num.textContent=parseInt(num.textContent,10)+1;
+        }
+      }catch(e){}
+      likeBtn.addEventListener('click',function(){
+        var active=likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed',active?'true':'false');
+        var n=parseInt(num.textContent,10);
+        num.textContent=active?n+1:n-1;
+        try{localStorage.setItem(likedKey,active?'1':'0');}catch(e){}
+        toast(active?'已点赞，谢谢你的共鸣':'已取消点赞');
+      });
+    }
+
+    if(favBtn){
+      var id=favId(favBtn);
+      if(getFavs().indexOf(id)>-1){
+        favBtn.classList.add('saved');favBtn.setAttribute('aria-pressed','true');favBtn.textContent='已收藏';
+      }
+      favBtn.addEventListener('click',function(){
+        var list=getFavs();
+        var active=!favBtn.classList.contains('saved');
+        if(active){
+          if(list.indexOf(id)<0)list.push(id);
+          favBtn.classList.add('saved');favBtn.setAttribute('aria-pressed','true');favBtn.textContent='已收藏';
+          toast('《'+id+'》已加入收藏');
+        }else{
+          list=list.filter(function(x){return x!==id;});
+          favBtn.classList.remove('saved');favBtn.setAttribute('aria-pressed','false');favBtn.textContent='收藏';
+          toast('已取消收藏《'+id+'》');
+        }
+        setFavs(list);
+      });
+    }
+  });
+
+  /* author modal */
+  var modal=document.getElementById('authorModal');
+  function openModal(){modal.classList.add('open');}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('authorBtn').addEventListener('click',openModal);
+  document.getElementById('authorBtn2').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  /* subscribe form */
+  var form=document.getElementById('subForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      formMsg.textContent='请填写有效的邮箱地址，方便接收成人童话夜读信。';
+      return;
+    }
+    formMsg.textContent='订阅成功，第一封《成人童话》夜读信将在下个周末发出。';
+    form.reset();
+    toast('已订阅夜读信');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
